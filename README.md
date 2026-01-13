@@ -2,6 +2,7 @@
 # Marci Metzger - Real Estate Website Revamp
 
 A modern, high-performance real estate landing page built with **Next.js 14**, **TailwindCSS**, and **Framer Motion**.  
+**This project is a design and technical revamp of [marcimetzger.com](https://marcimetzger.com/).**  
 Designed to reflect a premium "Navy & Gold" aesthetic with responsive layouts and smooth animations.
 
 ![Preview](public/images/rs=w1200,h600,cgtrue,m.jpg)
